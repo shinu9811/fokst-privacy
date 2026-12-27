@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fokst — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #0D1117;
+      --card: #161B22;
+      --border: #30363D;
+      --text: #F0F6FC;
+      --muted: #8B949E;
+      --accent: #2EA043;
+      --warn: #D29922;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 18px 60px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 26px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(46, 160, 67, 0.16);
+      border: 1px solid rgba(46, 160, 67, 0.45);
+      color: #39D353;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      margin-bottom: 12px;
+    }
+    h1 { margin: 0 0 6px; font-size: 28px; letter-spacing: -0.4px; }
+    .meta { color: var(--muted); font-size: 13px; margin-bottom: 24px; }
+    h2 {
+      margin: 26px 0 8px;
+      font-size: 17px;
+      color: var(--text);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    p, li { color: #C9D1D9; font-size: 14.5px; }
+    ul { padding-left: 20px; margin: 8px 0; }
+    li { margin-bottom: 6px; }
+    code {
+      background: #0D1117;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1px 6px;
+      font-size: 13px;
+      color: #F0F6FC;
+    }
+    a { color: #39D353; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .note {
+      margin-top: 14px;
+      padding: 12px 14px;
+      background: rgba(210, 153, 34, 0.10);
+      border: 1px solid rgba(210, 153, 34, 0.4);
+      border-radius: 10px;
+      font-size: 13.5px;
+      color: #E6EDF3;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="badge">OFFLINE-FIRST · ZERO ADS · NO ACCOUNTS</div>
+    <h1>Privacy Policy for Fokst</h1>
+    <div class="meta">
+      Package ID: <code>com.fokst.app</code> · Effective date: December 27, 2026 · Contact:
+      <a href="mailto:fokst.app@gmail.com">fokst.app@gmail.com</a>
+    </div>
+
+    <p>
+      Fokst is an offline-first focus timer and accountability tracker built around earned
+      sessions and local streaks. We do not require accounts, run ads, sell data, or operate
+      cloud servers that store your personal focus history.
+    </p>
+
+    <h2>1. Information We Collect</h2>
+    <p>
+      <strong>Fokst does not collect, transmit, or store personal data on our servers.</strong>
+      All app data you create — including subjects, focus session logs, strict pledge records,
+      redeemed scars, daily notes, goals, themes, and streak calculations — is stored locally
+      on your Android device using on-device storage (<code>SharedPreferences</code>).
+    </p>
+
+    <h2>2. Android Permissions Used</h2>
+    <ul>
+      <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Optional permission used only to show local timer completion alerts, ongoing session status, strict pledge scar notices, award unlocks, and daily streak reminders scheduled on your device.</li>
+      <li><strong>Vibration (<code>VIBRATE</code>):</strong> Used for countdown heartbeats, hold-to-break feedback, and timer completion haptics.</li>
+      <li><strong>Run at startup (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> Used solely to reschedule your local reminder notifications after your device restarts.</li>
+      <li><strong>Email intent query (<code>mailto:</code>):</strong> Used only when you tap <em>Send Feedback / Report a Bug</em>, handing control to your chosen email app. No email is sent automatically by Fokst.</li>
+    </ul>
+
+    <h2>3. User-Initiated Sharing & Backups</h2>
+    <p>
+      When you export a JSON backup or share a Proof-of-Work PNG card, the file is generated
+      locally on your device and handed to the Android share sheet. That data leaves your device
+      only because you explicitly chose to share or save it with another app or service.
+    </p>
+
+    <h2>4. Third-Party Services & In-App Purchases</h2>
+    <p>
+      The current testing version of Fokst includes no advertising networks, analytics SDKs, or
+      crash-reporting SDKs. If you choose to purchase optional Pro features in a future Play Store
+      release, payment processing and purchase verification will be handled through Google Play
+      Billing (and, where enabled, RevenueCat) in accordance with their respective privacy policies.
+      Fokst never receives or stores your card or bank details.
+    </p>
+    <div class="note">
+      <strong>Support emails:</strong> If you email <a href="mailto:fokst.app@gmail.com">fokst.app@gmail.com</a>
+      for support or feedback, we receive your email address and message solely to respond and improve the app.
+      We do not sell or share support correspondence with third parties.
+    </div>
+
+    <h2>5. Data Retention & Deletion</h2>
+    <p>
+      Because your focus data stays on your device, you have full control over it at all times:
+    </p>
+    <ul>
+      <li>Delete individual focus sessions directly inside the app's <strong>Log</strong> screen.</li>
+      <li>Delete all app data instantly by clearing Fokst's storage in Android Settings or uninstalling the app.</li>
+      <li>To request deletion of any support email you sent us, write to <a href="mailto:fokst.app@gmail.com">fokst.app@gmail.com</a>.</li>
+    </ul>
+
+    <h2>6. Security</h2>
+    <p>
+      Your focus records remain within Android's app-private sandbox on your device. If you export
+      a JSON backup file manually, store it safely as exported files are plain text JSON.
+    </p>
+
+    <h2>7. Children's Privacy</h2>
+    <p>
+      Fokst is not directed to children under 13 (or the applicable age of digital consent in your
+      country), and we do not knowingly collect personal information from children.
+    </p>
+
+    <h2>8. Changes to This Policy</h2>
+    <p>
+      We may update this policy when adding new features (such as enabling Google Play Billing or
+      subscription management). Changes will be posted on this page with an updated effective date.
+    </p>
+
+    <h2>9. Contact Us</h2>
+    <p>
+      For privacy questions, feedback, or deletion requests, contact:<br />
+      <strong>Fokst Support</strong> — <a href="mailto:fokst.app@gmail.com">fokst.app@gmail.com</a>
+    </p>
+  </main>
+</body>
+</html>
